@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 340px;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 13px;
+      color: #333;
+    }
+    h2 {
+      margin: 0 0 12px 0;
+      font-size: 15px;
+      color: #1a1a1a;
+    }
+    label {
+      display: block;
+      margin-bottom: 4px;
+      font-weight: 600;
+      color: #555;
+    }
+    input {
+      width: 100%;
+      padding: 6px 8px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 12px;
+      box-sizing: border-box;
+    }
+    input:focus {
+      outline: none;
+      border-color: #4a90d9;
+      box-shadow: 0 0 0 2px rgba(74, 144, 217, 0.2);
+    }
+    button {
+      width: 100%;
+      padding: 8px;
+      background: #4a90d9;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 13px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button:hover {
+      background: #3a7bc8;
+    }
+    .status {
+      margin-top: 8px;
+      padding: 6px;
+      border-radius: 4px;
+      text-align: center;
+      display: none;
+      font-size: 12px;
+    }
+    .status.success {
+      display: block;
+      background: #d4edda;
+      color: #155724;
+    }
+  </style>
+</head>
+<body>
+  <h2>Autotask Swagger Credentials</h2>
+
+  <label for="apiCode">ApiIntegrationCode</label>
+  <input type="text" id="apiCode" placeholder="API Integration Code">
+
+  <label for="userName">UserName</label>
+  <input type="text" id="userName" placeholder="username@domain.com">
+
+  <label for="secret">Secret</label>
+  <input type="password" id="secret" placeholder="Secret">
+
+  <button id="save">Save</button>
+  <div class="status" id="status">Saved!</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Autotask Swagger Auto-Fill",
+  "version": "1.0",
+  "description": "Auto-fills API credentials on Autotask Swagger UI",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://*.autotask.net/atservicesrest/swagger/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}
